@@ -1,0 +1,164 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.header {
+    background-color: rgb(29, 34, 84);
+    height: 40px;
+    width: 100%;
+    color: white;
+    text-align: center;
+}
+
+.content {
+    background-color: rgb(79, 96, 122);
+    height: 400px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+}
+
+.footer {
+    background-color: rgb(29, 34, 84);
+    width: 100%;
+    flex: 1;
+}
+
+
+
+.font3 {
+    height: 480px;
+    width: 380px;
+    background-color: #888;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+
+
+.label2 {
+    color: white;
+    font-size: 12px;
+    margin-top: -20px;
+
+}
+
+#input2 {
+    margin-top: 3px;
+    font-size: 14px;
+    text-align: center;
+}
+
+#input1 {
+    margin-top: 3px;
+    font-size: 14px;
+
+
+    text-align: center;
+}
+
+#input2::placeholder {
+    font-size: 8px;
+    color: #888;
+
+}
+
+#input1::placeholder {
+    font-size: 8px;
+    color: #888;
+}
+
+
+.font4 {}
+
+
+.font4 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 150px;
+    width: 310px;
+    background-color: #333;
+    border-radius: 5px;
+
+}
+
+.barre {
+    height: 10px;
+    width: 290px;
+    background-color: black;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.buttons {
+
+    margin-top: -50px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.button {
+
+    background-color: #7C7A7A;
+    font-size: 15px;
+    width: 40px;
+    border-radius: 3px;
+
+}
+
+.Suppr {
+    width: 70px;
+    background-color: #e0c735;
+    border-radius: 3px;
+}
+
+.Annuler {
+    width: 70px;
+    background-color: #e03535;
+    border-radius: 3px;
+}
+
+.Valider {
+    width: 70px;
+    background-color: #28b151;
+    border-radius: 3px;
+
+}
+
+.rechercher {
+    width: 75 px;
+    background-color: #28b151;
+    border-radius: 3px;
+
+}
+
+.button0 {
+    width: 128px;
+    background-color: #7C7A7A;
+    border-radius: 3px;
+
+}
+
+
+.button2 {}
+
+.button3 {}
+
+.button4 {}
